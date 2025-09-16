@@ -1,0 +1,158 @@
+\documentclass[a4paper,12pt, twocolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{graphicx}
+\graphicspath{ {images}}
+
+\title{%
+  Principles of Decentralized Problem Solving\\
+  Within the Ecosystem of Next-Generation Intelligent Computer Systems%
+}
+\author{Daniil Shunkevich}
+\date{} %
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\textbf{Abstract}—The paper considers the principles of decen-
+tralized problem solving within the ecosystem of next-
+generation intelligent computer systems, in particular, the
+architecture of such an ecosystem is considered from the
+point of view of organizing the process of problem solving,
+the roles of systems involved in the process of problem
+solving are separated. The principles of forming a collective
+of systems involved in problem solving, the stages of solving
+a particular problem by the resulting collective are specified.
+
+Keywords—Decentralized AI, multi-agent approach, OS-
+TIS technology, OSTIS Ecosystem, problem solver, sc-agent,
+ostis-system
+
+
+\end{abstract}
+
+\section{Introduction}
+Currently, one of the key trends in the field of intelli-
+gent technologies is the so-called decentralized artificial
+intelligence [1], [2]. This trend is caused, on the one hand,
+by the development and widespread use of autonomous
+mobile devices (both self-sufficient and as part of more
+complex systems, as in the case of various kinds of
+sensors), which interact intensively when solving tasks
+together, which, in particular, led to the emergence and
+development of such a trend as the Internet of Things.
+On the other hand, decentralization is necessary when
+solving problems of complex automation of various
+processes, for example, production. In this case, the
+implementation of an automation system with a mono-
+lithic centralized architecture becomes impossible, in this
+regard, the task of integrating a variety of heterogeneous
+devices and subsystems into a single information space,
+within which various models and methods of artificial
+intelligence are subsequently applied. There is a large
+number of studies aimed at developing the principles
+of problem solving in distributed teams of interacting
+computer systems [1]–[3].
+
+\section{OSTIS Ecosystem Architecture}
+A. Concept and main tasks of the OSTIS Ecosystem
+
+\textbf{OSTIS Ecosystem}— a sociotechnical ecosystem,
+which is a collective of interacting semantic computer
+systems and provides permanent support for the evolution
+and semantic compatibility of all its constituent systems
+throughout their life cycle [4], [8].
+In order to talk about the principles of problem solving
+within the OSTIS Ecosystem, it is necessary to clarify the
+architecture of the OSTIS Ecosystem and the advantages
+of the concept of such an ecosystem in the context of
+decentralized problem solving.
+
+The OSTIS Ecosystem, is a collective of interacting
+(via the Internet) [4]:
+\begin{itemize}
+  \item ostis-systems themselves;
+  \item users of the specified ostis-systems (both end users
+and developers);
+  \item  some computer systems that are not ostis-systems,
+but are considered by them as additional information
+resources or services.
+\end{itemize}
+ OSTIS Ecosystem is a form of implementation, im-
+provement and application of OSTIS Technology and,
+therefore, is a form of creation, development, self-
+organization of the market of semantically compatible
+computer systems and includes all resources necessary
+for this — informational, technological, personnel, orga-
+nizational, infrastructural.
+\includegraphics{fufuffyyt/merkurija-v-ovne.jpg}
+
+ One of the important tasks of the OSTIS Ecosystem is
+to ensure that the compatibility of the computer systems
+included in the OSTIS Ecosystem is maintained at all
+times, both during their development and during their
+operation. The problem here is that during the operation
+of the systems included in the OSTIS Ecosystem, they
+may change and thus compatibility may be compromised.
+ The solution of the above task involves solving the
+following subtasks:
+\begin{itemize}
+  \item operational implementation of all agreed changes to
+the standard of ostis-systems (including changes to
+the systems of used concepts and their correspond-
+ing terms) [9];
+   \item permanent support for a high level of mutual un-
+derstanding of all systems included in the OSTIS
+Ecosystem and all their users;
+   \item corporatr solution of various complex problems
+requiring coordination of activities of several (most
+often, a priori unknown) ostis-systems, as well as,
+possibly, some users.
+  \end{itemize}
+  We emphasize that the \textbf{independent ostis-systems} that
+are part of the OSTIS Ecosystem have special require-
+ments:
+\begin{itemize}
+  \item They should have all the necessary knowledge and
+skills to exchange messages and to organize purpose-
+ful interactions with other ostis-systems within the
+OSTIS Ecosystem.
+  \item In the conditions of constant change and evolu-
+tion of ostis-systems included in OSTIS Ecosystem,
+each of them should \underline{self monitor the state of
+its compatibility} (consistency) with all other ostis-
+systems, i.e. it should independently maintain this
+compatibility, coordinating with other ostis-systems
+all the changes that require coordination, occurring
+in itself and in other systems.
+  \item Each system included in the OSTIS Ecosystem shall:
+  \begin{itemize}
+      \item Learning intensely, actively and purposefully
+(both with the help of developmental teachers and
+independently), all human activities. It cannot be a part of any other \textit{ostis-community}.
+  \end{itemize}
+  \end{itemize}
+  Note that the proposed OSTIS Ecosystem architecture
+and the separation of ostis-communities is not exclusively
+part of the approach to organizing decentralized problem
+solving of applications. The OSTIS Ecosystem is a tool
+for the realization and evolution of the OSTIS Technology,
+in particular a basis for the realization of a component-
+based approach in the development of ostis-systems. In
+this paper, the architecture of the OSTIS Ecosystem
+is considered and refined in the context of collective
+problem solving.
+\[E=mc^2\]
+   $E=mc^2$
+  \begin{center}
+      \begin{tabular}{|c|c|c|}
+      \hline
+        cell1 &  cell2 &  cell3   \\
+         cell4  & cell5 & cell6 \\
+         \hline
+      \end{tabular}
+  \end{center} 
+ \end{document}
